@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>врядли</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: #222;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #333;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        table, th, td {
+            border: 1px solid #888;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            border-radius: 6px;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border: 1px solid #999;
+            border-radius: 4px;
+        }
+        form button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #222;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: #fff;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Добро пожаловать на мой сайт</h1>
+</header>
+
+<nav>
+    <a href="#about">Обо мне</a>
+    <a href="#main">Main</a>
+    <a href="#skills">Навыки</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#contact">Контакты</a>
+</nav>
+
+<section id="about">
+    <h2>Обо мне</h2>
+    <p>Люблю играть в кс.</p>
+</section>
+
+<section id="main">
+    <h2>Main (списки)</h2>
+    <ul>
+        <li>снайпер как монеси xD</li>
+        <li>рифлер как нико ковач</li>
+        <li>револьвер как у мурзофикса</li>
+    </ul>
+</section>
+
+<section id="skills">
+    <h2>Таблица навыков</h2>
+    <table>
+        <tr>
+            <th>Навык</th>
+            <th>Уровень</th>
+        </tr>
+        <tr>
+            <td>АВП</td>
+            <td>Очень высокий</td>
+        </tr>
+        <tr>
+            <td>АК-47</td>
+            <td>Высокий</td>
+        </tr>
+        <tr>
+            <td>Револьвер</td>
+            <td>Слабый</td>
+        </tr>
+    </table>
+</section>
+
+<section id="gallery">
+    <h2>Галерея</h2>
+    <div class="gallery">
+        <img src="https://imageproxy.waxpeer.com/insecure/rs:fit:552:385:0/g:nowe/f:webp/plain/https://steamcommunity-a.akamaihd.net/economy/image/class/730/520159645" alt="img">
+        <img src="https://cdn.esportfire-services.com/b4b2b298f93fba5b84d1bdf90c0c86ecd2962b88e2b4e547c7ac2db5d16e01b3" alt="img">
+        <img src="https://cdn.esportfire-services.com/4cb6f6ca6d36a95b5d4778e3de4af30c63e19476811d7dfccb10e71a7bc8d557" alt="img">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Контакты</h2>
+    <form>
+        <label>Имя:</label>
+        <input type="text" placeholder="Введите имя">
+
+        <label>Email *</label>
+        <input type="email" placeholder="Введите email" required>
+
+        <label>Номер:</label>
+        <input type="text" placeholder="Ваш номер">
+
+        <label>Сообщение:</label>
+        <textarea rows="4" placeholder="Ваше сообщение"></textarea>
+
+        <button type="submit">Отправить</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 врядли</p>
+</footer>
+
+</body>
+</html>
